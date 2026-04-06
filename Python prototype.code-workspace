@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../test python/patient_data"
+		},
+		{
+			"path": "../test python/__pycache__"
+		}
+	],
+	"settings": {}
+}
